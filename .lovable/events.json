@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "events": {
+    "project.destination_opened": {
+      "event_schema_version": 1,
+      "description": "A visitor opens a destination card.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "destination": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "destination"
+        ],
+        "type": "object"
+      }
+    },
+    "project.quote_submitted": {
+      "event_schema_version": 1,
+      "description": "A quote request is successfully stored.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {},
+        "type": "object"
+      }
+    },
+    "project.whatsapp_clicked": {
+      "event_schema_version": 1,
+      "description": "A visitor opens the Waiky WhatsApp contact link.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "placement": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "placement"
+        ],
+        "type": "object"
+      }
+    }
+  }
+}
